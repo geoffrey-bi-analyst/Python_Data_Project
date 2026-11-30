@@ -21,3 +21,27 @@ __pycache__/
 # Temporary files
 *.log
 .DS_Store
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Large datasets
+*.pkl
+*.parquet
+
+# Environment variables
+.env
+.env.*
+
+# Temporary files
+*.log
+.DS_Store
