@@ -1,0 +1,23 @@
+<CodeBlock language="gitignore" editable>
+# Python virtual environments
+.venv/
+venv/
+env/
+
+Python cache
+pycache/
+*.py[cod]
+Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+Environment variables and secrets
+.env
+.env.*
+VS Code local settings
+.vscode/
+Temporary files
+*.log
+.DS_Store
+Large data files (review before uploading)
+*.parquet
+*.sqlite
+</CodeBlock>
